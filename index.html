@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>CyberChef Decode Practice — Strings Only</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    :root{
+      --bg:#0f1223; --panel:#161a2e; --muted:#9197b3; --ink:#e9ecff;
+      --accent:#7aa2ff;
+      --mono:"SFMono-Regular",Consolas,Menlo,Monaco,ui-monospace,monospace;
+      --sans: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Inter, "Helvetica Neue", Arial;
+      --radius:14px;
+    }
+    *{box-sizing:border-box}
+    body{margin:0; padding:32px; background:var(--bg); color:var(--ink); font-family:var(--sans); line-height:1.5;}
+    header{max-width:1100px; margin:0 auto 24px auto;}
+    h1{font-size:clamp(24px,4vw,36px); margin:0 0 6px;}
+    p.lead{color:var(--muted); margin:6px 0 0}
+    .grid{max-width:1100px; margin:0 auto; display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:16px;}
+    .card{
+      background:linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.02));
+      border:1px solid rgba(255,255,255,0.08);
+      border-radius:var(--radius); padding:16px; position:relative;
+      box-shadow:0 6px 24px rgba(0,0,0,0.25);
+    }
+    .tag{display:inline-flex; align-items:center; gap:6px; font-size:12px; color:#cbd5ff; background:#0b0e1c; border:1px solid rgba(255,255,255,0.08); padding:6px 10px; border-radius:999px;}
+    pre, code{font-family:var(--mono); font-size:13px}
+    pre{background:var(--panel); border-radius:10px; padding:12px; overflow:auto; border:1px solid rgba(255,255,255,0.06); margin:10px 0 12px;}
+    .row{display:flex; gap:8px; flex-wrap:wrap}
+    button{
+      appearance:none; border:none; cursor:pointer;
+      padding:8px 12px; border-radius:10px; font-weight:600; color:#0c1222;
+      background:var(--accent); transition:.15s transform ease, .15s opacity ease;
+    }
+    button:hover{transform:translateY(-1px)}
+    .group-header{display:flex; align-items:center; justify-content:space-between; gap:12px; margin:28px auto 10px; max-width:1100px}
+    .group-header h2{margin:0; font-size:18px; color:#cbd5ff}
+    footer{max-width:1100px; margin:26px auto 0; color:var(--muted); font-size:12px}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>CyberChef Decode Practice — Strings Only</h1>
+    <p class="lead">(3 Easy, 3 Medium, 3 Hard, 1 Insane)</p>
+    <div class="row" style="margin-top:10px;">
+      <button id="copyAll">Copy all challenges</button>
+    </div>
+  </header>
+
+  <!-- EASY -->
+  <div class="group-header"><h2>Easy</h2></div>
+  <section class="grid">
+    <article class="card" id="E1">
+      <span class="tag">E1</span>
+      <pre id="challenge-E1"><code>eW91X2ZvdW5kX21l</code></pre>
+      <div class="row"><button data-copy="#challenge-E1">Copy</button></div>
+    </article>
+
+    <article class="card" id="E2">
+      <span class="tag">E2</span>
+      <pre id="challenge-E2"><code>796f755f666f756e645f6d655f616761696e</code></pre>
+      <div class="row"><button data-copy="#challenge-E2">Copy</button></div>
+    </article>
+
+    <article class="card" id="E3">
+      <span class="tag">E3</span>
+      <pre id="challenge-E3"><code>ONQWYYLNL5QWYZLZNN2W2===</code></pre>
+      <div class="row"><button data-copy="#challenge-E3">Copy</button></div>
+    </article>
+  </section>
+
+  <!-- MEDIUM -->
+  <div class="group-header"><h2>Medium</h2></div>
+  <section class="grid">
+    <article class="card" id="M1">
+      <span class="tag">M1</span>
+      <pre id="challenge-M1"><code>626e566d49484e7049486c3061584a315932567a49484a6c596e6c6a</code></pre>
+      <div class="row"><button data-copy="#challenge-M1">Copy</button></div>
+    </article>
+
+    <article class="card" id="M2">
+      <span class="tag">M2</span>
+      <pre id="challenge-M2"><code>TUZUR0s0VEpOWlBXV1pMREw1WEc2NVRDTVYyR1NYM1VNRlpXV1lJPQ==</code></pre>
+      <div class="row"><button data-copy="#challenge-M2">Copy</button></div>
+    </article>
+
+    <article class="card" id="M3">
+      <span class="tag">M3</span>
+      <pre id="challenge-M3"><code>Y2F2YWJpbiUyMHNlaHZkaXIlMkMlMjBiaXIlMjBkZSUyMFVSTCUyMGRlY29kZSUyMGVsZSUyMQ==</code></pre>
+      <div class="row"><button data-copy="#challenge-M3">Copy</button></div>
+    </article>
+  </section>
+
+  <!-- HARD -->
+  <div class="group-header"><h2>Hard</h2></div>
+  <section class="grid">
+    <article class="card" id="H1">
+      <span class="tag">H1</span>
+      <pre id="challenge-H1"><code>NGY0YTMyNTc0OTM2NTQ1NjRkNTE1MTQ3MzQzMjRjNDM0ZDQ2MzM0NzQzNTk1YTQxNGQ1NjVhNTc1MzQ5NDQ0YTRkNTI1ODQ1NTMzZDNkM2Q=</code></pre>
+      <div class="row"><button data-copy="#challenge-H1">Copy</button></div>
+    </article>
+
+    <article class="card" id="H2">
+      <span class="tag">H2</span>
+      <pre id="challenge-H2"><code>52574a554a6e56445a32677a6255516e4d30517252444135506a4a47577a383d</code></pre>
+      <div class="row"><button data-copy="#challenge-H2">Copy</button></div>
+    </article>
+
+    <article class="card" id="H3">
+      <span class="tag">H3</span>
+      <pre id="challenge-H3"><code>JA2HGSKBKBGFQMSHM5BSKMSGGB3E64RUM53FI2JTJR5E25CONJRTSSL2KVWU4TT2
+KJEUY3ZQOZJVG6SPNJUTSTCMJZGFKQSBIRAXGQTNNZEUCQKBIFASKM2EEUZUI===</code></pre>
+      <div class="row"><button data-copy="#challenge-H3">Copy</button></div>
+    </article>
+  </section>
+
+  <!-- INSANE -->
+  <div class="group-header"><h2>Insane</h2></div>
+  <section class="grid">
+    <article class="card" id="I1">
+      <span class="tag">I1</span>
+      <pre id="challenge-I1"><code>OWlsRWs5aC5yNjloLk4oOjE2ViM5aU9rQTlMaF00OWguTik5bFdXWDlpT18+OjJy
+YTM5aVAiRTlqcFhMOWlQIkY5aC5yNjloLyk5OjE2VUc5aVAuSTlsV1dXOWlqZTw2
+PyxiLzlpT2tBOWguWmA5aWs0SDY9RUpCOjE3JFQ5TGhRKzloMDpaOWpwTEc5Z2kj
+OTlsV2NfOWdpIzo5aWpvKjlpT1M6NjpYTFM5aC5mMDYhJGY4OWlqcUA2I2ZKODlp
+T19uOjJybF45aC81bToxNl83OWgwOmc=</code></pre>
+      <div class="row"><button data-copy="#challenge-I1">Copy</button></div>
+    </article>
+  </section>
+
+  <script>
+    // Copy one challenge
+    document.querySelectorAll('button[data-copy]').forEach(btn=>{
+      btn.addEventListener('click', ()=>{
+        const pre = document.querySelector(btn.getAttribute('data-copy'));
+        const text = pre ? pre.innerText : "";
+        navigator.clipboard.writeText(text).then(()=>{
+          btn.textContent = "Copied!";
+          setTimeout(()=>btn.textContent="Copy",900);
+        }).catch(()=>{
+          btn.textContent = "Copy failed";
+          setTimeout(()=>btn.textContent="Copy",1200);
+        });
+      });
+    });
+
+    // Copy all challenges
+    const copyAllBtn = document.getElementById('copyAll');
+    copyAllBtn.addEventListener('click', ()=>{
+      const all = Array.from(document.querySelectorAll('pre[id^="challenge-"]'))
+        .map(p => p.innerText.trim())
+        .join("\n\n---\n\n");
+      navigator.clipboard.writeText(all).then(()=>{
+        copyAllBtn.textContent = "All copied!";
+        setTimeout(()=>copyAllBtn.textContent="Copy all challenges",1200);
+      }).catch(()=>{
+        copyAllBtn.textContent = "Copy failed";
+        setTimeout(()=>copyAllBtn.textContent="Copy all challenges",1200);
+      });
+    });
+  </script>
+</body>
+</html>
+
